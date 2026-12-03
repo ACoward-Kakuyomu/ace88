@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 4.2)
-project(ace88 VERSION 1.0.0 LANGUAGES CXX)
+project(ace88 VERSION 1.0.1 LANGUAGES CXX)
 
 add_library(ace88_z80 STATIC src/core/z80.cpp)
 target_compile_features(ace88_z80 PUBLIC cxx_std_20)
