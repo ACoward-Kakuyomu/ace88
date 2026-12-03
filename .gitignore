@@ -1,0 +1,9 @@
+/build/
+/out/
+/roms/
+/media/
+*.[rR][oO][mM]
+*.[dD]88
+*.[wW][aA][vV]
+/CMakeUserPresets.json
+/.vs/
